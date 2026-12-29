@@ -5,10 +5,10 @@ I'm a full stack developer based in Leipzig, Germany. I started in technical sup
 I use AI tools every day, but I still write the specs first, test what I ship and keep the architecture simple enough to explain.
 ## Stack
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS, React Native with Expo
-**Backend and data:** Node.js, Prisma, PostgreSQL, Supabase, Docker
-**Testing:** Jest, Playwright
-**Earlier:** C#, ASP.NET, SQL
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, React Native with Expo
+- **Backend and data:** Node.js, Prisma, PostgreSQL, Supabase, Docker
+- **Testing:** Jest, Playwright
+- **Earlier:** C#, ASP.NET, SQL
 
 ## Looking for
 
